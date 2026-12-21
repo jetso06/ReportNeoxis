@@ -65,14 +65,14 @@ namespace Documentation
 
                 parameters = new List<ReportParameter>
     {
-        new ReportParameter("DocumentRef", "VEC/HR/2026/003"),
-        new ReportParameter("DocumentDate", "2026-12-20"),
-        new ReportParameter("BankName", "Bank Muscat"),
-        new ReportParameter("EmployeeName", "John Mathew"),
-        new ReportParameter("BankAccountNumber", "1234567890"),
-        new ReportParameter("LastWorkingDate", "2026-12-20"),
-        new ReportParameter("SignatoryName", "Authorised Signatory"),
-        new ReportParameter("SignatoryDesignation", "Director")
+            new ReportParameter("DocumentRef", "VEC/HR/2026/003"),
+            new ReportParameter("DocumentDate", "2026-12-20"),
+            new ReportParameter("BankName", "Bank Muscat"),
+            new ReportParameter("EmployeeName", "John Mathew"),
+            new ReportParameter("BankAccountNumber", "1234567890"),
+            new ReportParameter("LastWorkingDate", "2026-12-20"),
+            new ReportParameter("SignatoryName", "Authorised Signatory"),
+            new ReportParameter("SignatoryDesignation", "Director")
     };
             }
 

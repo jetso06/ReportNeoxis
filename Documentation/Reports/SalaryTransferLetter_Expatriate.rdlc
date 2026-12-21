@@ -1,13 +1,461 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
   <AutoRefresh>0</AutoRefresh>
   <ReportSections>
     <ReportSection>
       <Body>
         <ReportItems>
-          <Textbox Name="DocType"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="SALARY TRANSFER LETTER (EXPATRIATE)"</Value><Style><FontSize>11pt</FontSize><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style><TextAlign>Center</TextAlign></Style></Paragraph></Paragraphs><rd:DefaultName>DocType</rd:DefaultName><Top>0.35cm</Top><Left>0cm</Left><Height>0.5cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="DateRef"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="Date: " &amp; Format(Parameters!DocumentDate.Value, "dd MMMM yyyy")</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="Ref: " &amp; Parameters!DocumentRef.Value</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>DateRef</rd:DefaultName><Top>1.05cm</Top><Left>0cm</Left><Height>0.55cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="BankBlock"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="The Manager"</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="Bank Name: " &amp; Parameters!BankName.Value</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="Address: " &amp; Parameters!BankAddress.Value</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="Sultanate of Oman"</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>BankBlock</rd:DefaultName><Top>1.85cm</Top><Left>0cm</Left><Height>1.55cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="Salutation"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="Dear Sirs,"</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>Salutation</rd:DefaultName><Top>3.65cm</Top><Left>0cm</Left><Height>0.45cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="EmployeeDetails"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="Employee’s Name: " &amp; Parameters!EmployeeName.Value</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="Designation: " &amp; Parameters!Designation.Value</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="Date of Joining: " &amp; Format(Parameters!DateOfJoining.Value, "dd MMMM yyyy")</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="Employment Confirmed: " &amp; Parameters!EmploymentConfirmed.Value</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="Monthly Remuneration: OMR " &amp; Parameters!MonthlyRemuneration.Value</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="End of Service Benefit: OMR " &amp; Parameters!EndOfServiceBenefit.Value</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="(As of " &amp; Format(Parameters!EOSAsOfDate.Value, "dd MMMM yyyy") &amp; ")"</Value><Style><FontSize>9pt</FontSize></Style></TextRun><TextRun><Value>="Bank Account Number: " &amp; Parameters!BankAccountNumber.Value</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>EmployeeDetails</rd:DefaultName><Top>4.25cm</Top><Left>0cm</Left><Height>4.0cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="Certification"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="This is to certify that the above-named person is employed by our Company."</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>Certification</rd:DefaultName><Top>8.55cm</Top><Left>0cm</Left><Height>0.65cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="SalaryUndertaking"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="We undertake to transfer " &amp; Parameters!GenderPronoun.Value &amp; " total monthly salary less deductions if any, to " &amp; Parameters!GenderPronoun.Value &amp; " above-mentioned account as requested by " &amp; Parameters!GenderPronoun.Value &amp; " during " &amp; Parameters!GenderPronoun.Value &amp; " employment with our Company."</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>SalaryUndertaking</rd:DefaultName><Top>9.35cm</Top><Left>0cm</Left><Height>1.35cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="EOSUndertaking"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="Similarly, " &amp; Parameters!GenderPronoun.Value &amp; " end of service payment has not been assigned to any financial institution. The same, where applicable, shall be transferred to " &amp; Parameters!GenderPronoun.Value &amp; " account with your bank at the end of " &amp; Parameters!GenderPronoun.Value &amp; " employment with our Company, less deductions if any."</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>EOSUndertaking</rd:DefaultName><Top>10.95cm</Top><Left>0cm</Left><Height>1.65cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="TerminationUndertaking"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="Further, we undertake to inform you immediately if " &amp; Parameters!GenderPronoun.Value &amp; " employment with us is terminated. This undertaking is irrevocable and will not be cancelled until we receive a Clearance Certificate from you."</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>TerminationUndertaking</rd:DefaultName><Top>12.85cm</Top><Left>0cm</Left><Height>1.25cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="Disclaimer"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="Please note that this letter is issued on employee’s own request, without any guarantee, financial responsibility or obligation whatsoever on this Company, its Management or its Owners."</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>Disclaimer</rd:DefaultName><Top>14.3cm</Top><Left>0cm</Left><Height>1.35cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="Closing"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="Yours faithfully"</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>Closing</rd:DefaultName><Top>15.9cm</Top><Left>0cm</Left><Height>0.5cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox><Textbox Name="Signatory"><CanGrow>true</CanGrow><KeepTogether>true</KeepTogether><Paragraphs><Paragraph><TextRuns><TextRun><Value>="Name: " &amp; Parameters!SignatoryName.Value</Value><Style><FontSize>9pt</FontSize><FontWeight>Bold</FontWeight></Style></TextRun><TextRun><Value>="Authorised Signatory"</Value><Style><FontSize>9pt</FontSize><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style/></Paragraph></Paragraphs><rd:DefaultName>Signatory</rd:DefaultName><Top>16.7cm</Top><Left>0cm</Left><Height>1.4cm</Height><Width>18cm</Width><Style><Border><Style>None</Style></Border><PaddingLeft>2pt</PaddingLeft><PaddingRight>2pt</PaddingRight><PaddingTop>1pt</PaddingTop><PaddingBottom>1pt</PaddingBottom></Style></Textbox></ReportItems>
-        <Height>18.5cm</Height>
-        <Style/>
+          <Textbox Name="DocType">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="SALARY TRANSFER LETTER (EXPATRIATE)"</Value>
+                    <Style>
+                      <FontSize>11pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>DocType</rd:DefaultName>
+            <Top>0.35cm</Top>
+            <Height>0.5cm</Height>
+            <Width>18cm</Width>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="DateRef">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Date: " &amp; Format(Parameters!DocumentDate.Value, "dd MMMM yyyy")</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="Ref: " &amp; Parameters!DocumentRef.Value</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>DateRef</rd:DefaultName>
+            <Top>2.32cm</Top>
+            <Height>0.55cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="BankBlock">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="The Manager"</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="Bank Name: " &amp; Parameters!BankName.Value</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="Address: " &amp; Parameters!BankAddress.Value</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="Sultanate of Oman"</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>BankBlock</rd:DefaultName>
+            <Top>3.12cm</Top>
+            <Height>0.96792cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>2</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Salutation">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Dear Sirs,"</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Salutation</rd:DefaultName>
+            <Top>4.285cm</Top>
+            <Height>0.45cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>3</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="EmployeeDetails">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Employee’s Name: " &amp; Parameters!EmployeeName.Value</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="Designation: " &amp; Parameters!Designation.Value</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="Date of Joining: " &amp; Format(Parameters!DateOfJoining.Value, "dd MMMM yyyy")</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="Employment Confirmed: " &amp; Parameters!EmploymentConfirmed.Value</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="Monthly Remuneration: OMR " &amp; Parameters!MonthlyRemuneration.Value</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="End of Service Benefit: OMR " &amp; Parameters!EndOfServiceBenefit.Value</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="(As of " &amp; Format(Parameters!EOSAsOfDate.Value, "dd MMMM yyyy") &amp; ")"</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="Bank Account Number: " &amp; Parameters!BankAccountNumber.Value</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>EmployeeDetails</rd:DefaultName>
+            <Top>5.2025cm</Top>
+            <Height>1.38944cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>4</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Certification">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="This is to certify that the above-named person is employed by our Company."</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Certification</rd:DefaultName>
+            <Top>6.645cm</Top>
+            <Height>0.65cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>5</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="SalaryUndertaking">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="We undertake to transfer " &amp; Parameters!GenderPronoun.Value &amp; " total monthly salary less deductions if any, to " &amp; Parameters!GenderPronoun.Value &amp; " above-mentioned account as requested by " &amp; Parameters!GenderPronoun.Value &amp; " during " &amp; Parameters!GenderPronoun.Value &amp; " employment with our Company."</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>SalaryUndertaking</rd:DefaultName>
+            <Top>7.445cm</Top>
+            <Height>1.35cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>6</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="EOSUndertaking">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Similarly, " &amp; Parameters!GenderPronoun.Value &amp; " end of service payment has not been assigned to any financial institution. The same, where applicable, shall be transferred to " &amp; Parameters!GenderPronoun.Value &amp; " account with your bank at the end of " &amp; Parameters!GenderPronoun.Value &amp; " employment with our Company, less deductions if any."</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>EOSUndertaking</rd:DefaultName>
+            <Top>9.045cm</Top>
+            <Height>1.65cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>7</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="TerminationUndertaking">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Further, we undertake to inform you immediately if " &amp; Parameters!GenderPronoun.Value &amp; " employment with us is terminated. This undertaking is irrevocable and will not be cancelled until we receive a Clearance Certificate from you."</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>TerminationUndertaking</rd:DefaultName>
+            <Top>10.945cm</Top>
+            <Height>1.25cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>8</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Disclaimer">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Please note that this letter is issued on employee’s own request, without any guarantee, financial responsibility or obligation whatsoever on this Company, its Management or its Owners."</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Disclaimer</rd:DefaultName>
+            <Top>12.395cm</Top>
+            <Height>1.35cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>9</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Closing">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Yours faithfully"</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Closing</rd:DefaultName>
+            <Top>13.995cm</Top>
+            <Height>0.5cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>10</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Signatory">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Name: " &amp; Parameters!SignatoryName.Value</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="Authorised Signatory"</Value>
+                    <Style>
+                      <FontSize>9pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Signatory</rd:DefaultName>
+            <Top>14.795cm</Top>
+            <Height>1.4cm</Height>
+            <Width>18cm</Width>
+            <ZIndex>11</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>1pt</PaddingTop>
+              <PaddingBottom>1pt</PaddingBottom>
+            </Style>
+          </Textbox>
+        </ReportItems>
+        <Height>16.5125cm</Height>
+        <Style />
       </Body>
       <Width>18cm</Width>
       <Page>
@@ -104,7 +552,7 @@ Tel: +968 2208 6800
                   <TextRuns>
                     <TextRun>
                       <Value>="Page " &amp; Globals!PageNumber &amp; " of " &amp; Globals!TotalPages</Value>
-                      <Style/>
+                      <Style />
                     </TextRun>
                   </TextRuns>
                   <Style>
@@ -135,7 +583,7 @@ Tel: +968 2208 6800
                   <TextRuns>
                     <TextRun>
                       <Value>=Parameters!DocumentRef.Value</Value>
-                      <Style/>
+                      <Style />
                     </TextRun>
                   </TextRuns>
                   <Style>
@@ -168,10 +616,10 @@ Tel: +968 2208 6800
                   <TextRuns>
                     <TextRun>
                       <Value>=Format(Parameters!DocumentDate.Value, "dd MMMM yyyy")</Value>
-                      <Style/>
+                      <Style />
                     </TextRun>
                   </TextRuns>
-                  <Style/>
+                  <Style />
                 </Paragraph>
               </Paragraphs>
               <rd:DefaultName>DocumentDate</rd:DefaultName>
@@ -204,12 +652,174 @@ Tel: +968 2208 6800
         <TopMargin>1.5cm</TopMargin>
         <BottomMargin>1.5cm</BottomMargin>
         <ColumnSpacing>0.13cm</ColumnSpacing>
-        <Style/>
+        <Style />
       </Page>
     </ReportSection>
   </ReportSections>
+  <ReportParameters>
+    <ReportParameter Name="DocumentRef">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>DocumentRef</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="DocumentDate">
+      <DataType>DateTime</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>DocumentDate</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="BankName">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>BankName</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="BankAddress">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>BankAddress</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="EmployeeName">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>EmployeeName</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Designation">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Designation</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="DateOfJoining">
+      <DataType>DateTime</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>DateOfJoining</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="EmploymentConfirmed">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>EmploymentConfirmed</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="MonthlyRemuneration">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>MonthlyRemuneration</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="EndOfServiceBenefit">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>EndOfServiceBenefit</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="EOSAsOfDate">
+      <DataType>DateTime</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>EOSAsOfDate</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="BankAccountNumber">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>BankAccountNumber</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="GenderPronoun">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>GenderPronoun</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="SignatoryName">
+      <DataType>String</DataType>
+      <Nullable>true</Nullable>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>SignatoryName</Prompt>
+    </ReportParameter>
+  </ReportParameters>
   <ReportParametersLayout>
-    <GridLayoutDefinition><NumberOfColumns>4</NumberOfColumns><NumberOfRows>4</NumberOfRows><CellDefinitions><CellDefinition><ColumnIndex>0</ColumnIndex><RowIndex>0</RowIndex><ParameterName>DocumentRef</ParameterName></CellDefinition><CellDefinition><ColumnIndex>1</ColumnIndex><RowIndex>0</RowIndex><ParameterName>DocumentDate</ParameterName></CellDefinition><CellDefinition><ColumnIndex>2</ColumnIndex><RowIndex>0</RowIndex><ParameterName>BankName</ParameterName></CellDefinition><CellDefinition><ColumnIndex>3</ColumnIndex><RowIndex>0</RowIndex><ParameterName>BankAddress</ParameterName></CellDefinition><CellDefinition><ColumnIndex>0</ColumnIndex><RowIndex>1</RowIndex><ParameterName>EmployeeName</ParameterName></CellDefinition><CellDefinition><ColumnIndex>1</ColumnIndex><RowIndex>1</RowIndex><ParameterName>Designation</ParameterName></CellDefinition><CellDefinition><ColumnIndex>2</ColumnIndex><RowIndex>1</RowIndex><ParameterName>DateOfJoining</ParameterName></CellDefinition><CellDefinition><ColumnIndex>3</ColumnIndex><RowIndex>1</RowIndex><ParameterName>EmploymentConfirmed</ParameterName></CellDefinition><CellDefinition><ColumnIndex>0</ColumnIndex><RowIndex>2</RowIndex><ParameterName>MonthlyRemuneration</ParameterName></CellDefinition><CellDefinition><ColumnIndex>1</ColumnIndex><RowIndex>2</RowIndex><ParameterName>EndOfServiceBenefit</ParameterName></CellDefinition><CellDefinition><ColumnIndex>2</ColumnIndex><RowIndex>2</RowIndex><ParameterName>EOSAsOfDate</ParameterName></CellDefinition><CellDefinition><ColumnIndex>3</ColumnIndex><RowIndex>2</RowIndex><ParameterName>BankAccountNumber</ParameterName></CellDefinition><CellDefinition><ColumnIndex>0</ColumnIndex><RowIndex>3</RowIndex><ParameterName>GenderPronoun</ParameterName></CellDefinition><CellDefinition><ColumnIndex>1</ColumnIndex><RowIndex>3</RowIndex><ParameterName>SignatoryName</ParameterName></CellDefinition></CellDefinitions></GridLayoutDefinition></ReportParametersLayout>
+    <GridLayoutDefinition>
+      <NumberOfColumns>4</NumberOfColumns>
+      <NumberOfRows>4</NumberOfRows>
+      <CellDefinitions>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>0</RowIndex>
+          <ParameterName>DocumentRef</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>1</ColumnIndex>
+          <RowIndex>0</RowIndex>
+          <ParameterName>DocumentDate</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>2</ColumnIndex>
+          <RowIndex>0</RowIndex>
+          <ParameterName>BankName</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>3</ColumnIndex>
+          <RowIndex>0</RowIndex>
+          <ParameterName>BankAddress</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>1</RowIndex>
+          <ParameterName>EmployeeName</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>1</ColumnIndex>
+          <RowIndex>1</RowIndex>
+          <ParameterName>Designation</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>2</ColumnIndex>
+          <RowIndex>1</RowIndex>
+          <ParameterName>DateOfJoining</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>3</ColumnIndex>
+          <RowIndex>1</RowIndex>
+          <ParameterName>EmploymentConfirmed</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>2</RowIndex>
+          <ParameterName>MonthlyRemuneration</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>1</ColumnIndex>
+          <RowIndex>2</RowIndex>
+          <ParameterName>EndOfServiceBenefit</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>2</ColumnIndex>
+          <RowIndex>2</RowIndex>
+          <ParameterName>EOSAsOfDate</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>3</ColumnIndex>
+          <RowIndex>2</RowIndex>
+          <ParameterName>BankAccountNumber</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>0</ColumnIndex>
+          <RowIndex>3</RowIndex>
+          <ParameterName>GenderPronoun</ParameterName>
+        </CellDefinition>
+        <CellDefinition>
+          <ColumnIndex>1</ColumnIndex>
+          <RowIndex>3</RowIndex>
+          <ParameterName>SignatoryName</ParameterName>
+        </CellDefinition>
+      </CellDefinitions>
+    </GridLayoutDefinition>
+  </ReportParametersLayout>
   <EmbeddedImages>
     <EmbeddedImage Name="veclogo">
       <MIMEType>image/jpeg</MIMEType>
@@ -317,4 +927,4 @@ fJ3a0i1tEhEn2ceNpyzhjHTW8I917oo/yZ6O/nef8KL+yuk+pvkB8Pqz+Wz8Dutexcd2HumHsfJ5Nt7y
   </EmbeddedImages>
   <rd:ReportUnitType>Cm</rd:ReportUnitType>
   <rd:ReportID>ece7119b-e525-48bd-af65-d72b7f679dcd</rd:ReportID>
-<ReportParameters><ReportParameter Name="DocumentRef"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>DocumentRef</Prompt></ReportParameter><ReportParameter Name="DocumentDate"><DataType>DateTime</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>DocumentDate</Prompt></ReportParameter><ReportParameter Name="BankName"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>BankName</Prompt></ReportParameter><ReportParameter Name="BankAddress"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>BankAddress</Prompt></ReportParameter><ReportParameter Name="EmployeeName"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>EmployeeName</Prompt></ReportParameter><ReportParameter Name="Designation"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>Designation</Prompt></ReportParameter><ReportParameter Name="DateOfJoining"><DataType>DateTime</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>DateOfJoining</Prompt></ReportParameter><ReportParameter Name="EmploymentConfirmed"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>EmploymentConfirmed</Prompt></ReportParameter><ReportParameter Name="MonthlyRemuneration"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>MonthlyRemuneration</Prompt></ReportParameter><ReportParameter Name="EndOfServiceBenefit"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>EndOfServiceBenefit</Prompt></ReportParameter><ReportParameter Name="EOSAsOfDate"><DataType>DateTime</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>EOSAsOfDate</Prompt></ReportParameter><ReportParameter Name="BankAccountNumber"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>BankAccountNumber</Prompt></ReportParameter><ReportParameter Name="GenderPronoun"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>GenderPronoun</Prompt></ReportParameter><ReportParameter Name="SignatoryName"><DataType>String</DataType><Nullable>true</Nullable><AllowBlank>true</AllowBlank><Prompt>SignatoryName</Prompt></ReportParameter></ReportParameters></Report>
+</Report>
