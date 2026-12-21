@@ -431,6 +431,7 @@
   <ItemGroup>
     <EmbeddedResource Include="Reports\BankIntimationLetter.rdlc" />
     <EmbeddedResource Include="Reports\ConfirmationOfEmployment.rdlc" />
+    <EmbeddedResource Include="Reports\EndOfEmploymentContract.rdlc" />
     <EmbeddedResource Include="Reports\ServiceCertificate.rdlc" />
   </ItemGroup>
   <PropertyGroup>

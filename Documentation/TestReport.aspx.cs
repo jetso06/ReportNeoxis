@@ -75,11 +75,30 @@ namespace Documentation
         new ReportParameter("SignatoryDesignation", "Director")
     };
             }
+
+            else if (selectedCertificate == "EndOfEmploymentContract")
+            {
+                reportName = "Documentation.Reports.EndOfEmploymentContract.rdlc";
+                pdfFileName = "EndOfEmploymentContract.pdf";
+
+                parameters = new List<ReportParameter>
+    {
+        new ReportParameter("DocumentRef", "VEC/HR/2026/004"),
+        new ReportParameter("DocumentDate", "2026-12-20"),
+        new ReportParameter("EmployeeName", "John Mathew"),
+        new ReportParameter("EmploymentContractRef", "VEC/HR/2025/001"),
+        new ReportParameter("EmploymentContractDate", "2025-01-01"),
+        new ReportParameter("LastWorkingDate", "2026-12-20"),
+        new ReportParameter("SignatoryName", "Authorised Signatory"),
+        new ReportParameter("SignatoryDesignation", "Director")
+    };
+            }
             else
             {
                 lblError.Text = "Invalid certificate selection.";
                 return;
             }
+
 
             ReportViewer1.LocalReport.ReportEmbeddedResource = reportName;
 

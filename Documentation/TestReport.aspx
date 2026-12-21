@@ -197,6 +197,8 @@
         Value="ConfirmationOfEmployment" />
     <asp:ListItem Text="Bank Intimation Letter"
         Value="BankIntimationLetter" />
+    <asp:ListItem Text="End of Employment Contract"
+        Value="EndOfEmploymentContract" />
 </asp:DropDownList>
     </div>
 </div>
