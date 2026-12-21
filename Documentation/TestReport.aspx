@@ -9,7 +9,7 @@
 <!DOCTYPE html>
 <html>
 <head runat="server">
-    <title>Service Certificate Generator</title>
+    <title>HR Letter Generator</title>
 
     <style>
         * {
@@ -199,6 +199,12 @@
         Value="BankIntimationLetter" />
     <asp:ListItem Text="End of Employment Contract"
         Value="EndOfEmploymentContract" />
+    <asp:ListItem Text="Resignation Acceptance Letter"
+        Value="ResignationAcceptanceLetter" />
+    <asp:ListItem Text="Salary Transfer Letter - Expatriate Employee"
+        Value="SalaryTransferLetterExpatriate" />
+    <asp:ListItem Text="Salary Transfer Letter - Omani"
+        Value="SalaryTransferLetterOmani" />
 </asp:DropDownList>
     </div>
 </div>
